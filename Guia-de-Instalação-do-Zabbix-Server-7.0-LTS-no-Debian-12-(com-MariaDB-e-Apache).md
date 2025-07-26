@@ -57,8 +57,8 @@ Instale todos os componentes necessários do Zabbix e as extensões PHP exigidas
 
 Bash
 
-sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-agent zabbix-sql-scripts -y
-sudo apt install php-cli libapache2-mod-php8.2 php8.2-mysql php8.2-gd php8.2-xml php8.2-mbstring php8.2-bcmath php8.2-ldap -y
+`sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-agent zabbix-sql-scripts -y`
+`sudo apt install php-cli libapache2-mod-php8.2 php8.2-mysql php8.2-gd php8.2-xml php8.2-mbstring php8.2-bcmath php8.2-ldap -y`
 Passo 6: Importar o Esquema Inicial do Banco de Dados Zabbix
 Os scripts SQL para criar o esquema do banco de dados são instalados com o pacote zabbix-sql-scripts. Eles precisam ser importados.
 
