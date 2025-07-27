@@ -1,8 +1,3 @@
-
-# Guia de Instalação do Zabbix Agent 7.0 no Debian 12
-
----
-
 ## 🧱 Passo 1: Atualizar o Sistema
 
 Atualize a lista de pacotes no seu servidor cliente Debian 12.
