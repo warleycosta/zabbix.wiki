@@ -73,7 +73,7 @@ Você deve ver algo como: `Active: active (running)`
 
 ---
 
-## 🔐 Passo 7: Configurar o Firewall no Cliente Debian 12 (UFW)
+## 🔐 Passo 7: Configurar o Firewall no Cliente Debian 12 (UFW) (OPCIONAL)
 
 Se estiver usando o UFW, permita o tráfego do Zabbix Server:
 
