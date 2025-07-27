@@ -1,6 +1,3 @@
-
-# Guia de Instalação do Zabbix Server 7.0 LTS no Debian 12 (com MariaDB e Apache)
-
 Este guia detalha o processo de instalação do Zabbix Server 7.0 LTS no Debian 12 "Bookworm", utilizando MariaDB como banco de dados e Apache como servidor web. Ele incorpora as melhores práticas e correções para um ambiente Debian.
 
 **Objetivo:** Instalar o Zabbix Server 7.0 LTS para monitoramento, acessível via `http://[IP_DO_SERVIDOR]/zabbix`.
