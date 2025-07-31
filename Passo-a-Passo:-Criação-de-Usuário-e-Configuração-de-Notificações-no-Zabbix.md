@@ -28,7 +28,7 @@ O Zabbix opera com base em grupos de usuários e permissões. É melhor criar um
 1. Na aba **Mídia**, clique no botão **Adicionar**.
 2. Configure os campos:
    - **Tipo**: `Email` (ou o tipo de mídia que você configurou).
-   - **Enviar para**: `warley.lago@outlook.com`
+   - **Enviar para**: `seu_email`
    - **When active**: `1-7,00:00-24:00` (receber alertas a qualquer momento).
    - **Use severity**: Mantenha todas as severidades selecionadas.
 3. Clique em **Adicionar** no popup.
