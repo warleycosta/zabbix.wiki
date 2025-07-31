@@ -52,4 +52,4 @@ O Zabbix opera com base em grupos de usuários e permissões. É melhor criar um
 2. Simule o problema que acionará a trigger (ex: carga de CPU alta, serviço parado, etc.).
 3. Vá para **Monitoramento > Incidentes** e confirme que o problema foi detectado.
 4. Vá para **Alertas > Log de ações** e verifique se a notificação foi enviada para o grupo `Equipe de NOC` e para o usuário `NOC.Monitoramento`.
-5. Verifique a caixa de entrada do e-mail `warley.lago@outlook.com` para confirmar o recebimento da notificação.
+5. Verifique a caixa de entrada do e-mail para confirmar o recebimento da notificação.
