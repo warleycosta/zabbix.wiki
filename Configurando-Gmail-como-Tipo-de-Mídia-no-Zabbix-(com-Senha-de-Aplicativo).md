@@ -51,3 +51,5 @@ Este guia mostra como habilitar notificações por e-mail no Zabbix usando uma c
 ---
 
 Após essa configuração, você poderá utilizar esse tipo de mídia ao criar ou editar usuários para receber notificações por e-mail.
+
+Ref: https://infotechys-com.translate.goog/gmail-notifications-in-zabbix/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc
