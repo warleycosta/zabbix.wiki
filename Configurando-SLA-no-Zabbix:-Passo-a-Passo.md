@@ -10,7 +10,7 @@ Verifique se o seu host (no exemplo, um host que simula um link de acesso) e a t
 
 1. Acesse **Serviços** no Zabbix.
 2. Clique em **Modo editar** e depois em **Criar serviço**.
-3. Dê um nome ao serviço (ex: `Serviço de Aplicação`).
+3. Dê um nome ao serviço (ex: `Serviço de Perfomance`).
 4. Em **Regra de cálculo de status**, selecione **O mais crítico dos serviços filho**.
 5. Na aba Etiquetas Adicione uma **etiqueta (tag)** do serviço para o SLA. Ex: Link e Acesso
 6. Salve o serviço.
@@ -21,7 +21,7 @@ Verifique se o seu host (no exemplo, um host que simula um link de acesso) e a t
 
 1. Dentro do serviço pai que você acabou de criar, clique no ícone **"+"** e selecione **Adicionar um serviço**.
 2. Nomeie o serviço filho (ex: `Disponibilidade`).
-3. Em **Tag de problema**, adicione a tag que você configurou na sua trigger (no exemplo, `disponibilidade` com o valor `link`).
+3. Em **Tag de problema**, adicione a tag que você configurou na sua trigger (no exemplo, `scope` com o valor `availability`).
 4. Salve o serviço filho.
 
 ---
