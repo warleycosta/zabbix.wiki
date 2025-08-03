@@ -10,9 +10,9 @@ Verifique se o seu host (no exemplo, um host que simula um link de acesso) e a t
 
 1. Acesse **Serviços** no Zabbix.
 2. Clique em **Modo editar** e depois em **Criar serviço**.
-3. Dê um nome ao serviço (ex: `P link de acesso`).
+3. Dê um nome ao serviço (ex: `Serviço de Aplicação`).
 4. Em **Regra de cálculo de status**, selecione **O mais crítico dos serviços filho**.
-5. Adicione uma **etiqueta (tag)** do serviço para o SLA. No vídeo, foi usado `link` com o valor `acesso`.
+5. Na aba Etiquetas Adicione uma **etiqueta (tag)** do serviço para o SLA. Ex: Link e Acesso
 6. Salve o serviço.
 
 ---
